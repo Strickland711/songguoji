@@ -1,0 +1,8 @@
+{
+  "name": "Pinecone Notes (松果记)",
+  "description": "An AI-powered tutoring management platform for student performance tracking, report generation, and data visualization.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
